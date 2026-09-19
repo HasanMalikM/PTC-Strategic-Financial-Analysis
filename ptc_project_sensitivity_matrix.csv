@@ -1,0 +1,4 @@
+Scenario Matrix,Applied Discount Rate,Resulting project NPV (PKR),Strategic Action Verdict
+Optimistic Macro (WACC -2%),14.29%,"PKR 1,783,752,665.53",ACCEPT PROJECT
+Base Case Hurdle (WACC),16.29%,"PKR 1,462,468,455.75",ACCEPT PROJECT
+Pessimistic Macro (WACC +2%),18.29%,"PKR 1,165,945,458.73",ACCEPT PROJECT

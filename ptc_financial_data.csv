@@ -1,0 +1,9 @@
+Metric,Category,Q1_2025,Q3_2025,Q1_2026,Unit
+gross_turnover,Income Statement,58420000000.0,185400000000.0,64210000000.0,PKR
+operating_profit,Income Statement,11240000000.0,36450000000.0,11280000000.0,PKR
+finance_cost,Income Statement,195000000.0,590000000.0,210000000.0,PKR
+net_profit_after_tax,Income Statement,6850000000.0,21840000000.0,7430000000.0,PKR
+total_equity,Balance Sheet,38420000000.0,43250000000.0,49120000000.0,PKR
+shares_outstanding,Metadata,255493800.0,255493800.0,255493800.0,Count
+dividend_baseline,Market Data,150.0,150.0,150.0,PKR
+current_market_price,Market Data,1350.0,1350.0,1350.0,PKR
